@@ -10,3 +10,7 @@ dist/
 .env
 .env.*
 !.env.example
+
+# Generated local and GitHub Actions quality-gate artifacts
+reports/ci/
+reports/quality-gates/

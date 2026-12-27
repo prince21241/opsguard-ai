@@ -6,6 +6,8 @@ Phase 1 provides an offline, reusable Python evaluation engine, a versioned gold
 
 **Phase 2:** Local document retrieval and OpenAI answer generation are now implemented. See the [Phase 2 guide](docs/phase2.md) for setup, the local demo, benchmarks, and verified live OpenAI results.
 
+**Phase 3:** GitHub Actions now runs offline tests, lint, and healthy/broken quality controls. See the [Phase 3 guide](docs/phase3.md) for the local gate and a safe failure exercise. GitHub-hosted verification begins after these changes are pushed.
+
 **All financial policies, Q&A examples, currency, and jurisdictions in this repository are synthetic. They are software test data, not real lending guidance or compliance advice.**
 
 ## Architecture
@@ -89,7 +91,7 @@ Empty retrieval yields zero recall, precision, and hit rate. Empty citations sco
 .\.venv\Scripts\ruff format --check .
 ```
 
-The current Phase 1 and Phase 2 implementation was verified on Python 3.12.10: **102 tests passed**, Ruff lint passed, and formatting passed. Tests cover dataset support, schema errors, duplicate/missing/extra IDs, metric edge cases, configurable inclusive thresholds, JSON reports, and CLI exit codes. No AWS credentials or API keys are used.
+The current implementation was verified locally on Python 3.12.10: **118 tests passed**, Ruff lint passed, and formatting passed. Tests cover dataset support, schema errors, duplicate/missing/extra IDs, metric edge cases, configurable inclusive thresholds, JSON reports, and CLI exit codes. No AWS credentials or API keys are used.
 
 ## Limitations and next phase
 
@@ -97,4 +99,4 @@ Exact match is lexical, not a semantic correctness measure. Correct paraphrases 
 
 The engine exposes an optional `AnswerJudge` protocol for future question, prediction, and evidence evaluation. Phase 1 does not implement or call a model judge. Direct library users should call `validate_golden` before `evaluate` when corpus integrity checking is required; `evaluate` independently checks question IDs and dataset versions.
 
-Phase 2 now implements a retrieval-backed command-line application with OpenAI generation, prediction capture, traces, and benchmark integration. See [docs/phase2.md](docs/phase2.md) for actual retrieval and verified live-model results. Phase 1 remains the offline regression baseline. Frontend, cloud infrastructure, and CI quality gates remain outside the implemented scope.
+Phase 2 now implements a retrieval-backed command-line application with OpenAI generation, prediction capture, traces, and benchmark integration. See [docs/phase2.md](docs/phase2.md) for actual retrieval and verified live-model results. Phase 1 remains the offline regression baseline. Phase 3 adds an offline GitHub Actions quality gate; see [docs/phase3.md](docs/phase3.md). Frontend, cloud infrastructure, and deployment remain outside the implemented scope.
