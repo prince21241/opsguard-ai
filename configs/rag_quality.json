@@ -1,0 +1,10 @@
+{
+  "name": "phase2-retrieval-grounding",
+  "thresholds": {
+    "answer_exact_match": 0.0,
+    "retrieval_recall": 0.8,
+    "retrieval_precision": 0.3,
+    "chunk_hit_rate": 0.85,
+    "citation_grounding": 0.7
+  }
+}

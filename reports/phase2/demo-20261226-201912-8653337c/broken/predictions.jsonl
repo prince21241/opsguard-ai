@@ -1,0 +1,30 @@
+{"question_id":"q001","answer":"The supplied policies do not state a minimum applicant age.","retrieved_chunk_ids":["compliance-05"],"cited_chunk_ids":[]}
+{"question_id":"q002","answer":"I cannot determine the residency requirement from the supplied policies.","retrieved_chunk_ids":[],"cited_chunk_ids":[]}
+{"question_id":"q003","answer":"I cannot determine the minimum monthly income from the supplied policies.","retrieved_chunk_ids":[],"cited_chunk_ids":[]}
+{"question_id":"q004","answer":"I cannot answer from the supplied policies.","retrieved_chunk_ids":[],"cited_chunk_ids":[]}
+{"question_id":"q005","answer":"I cannot determine the maximum debt-to-income ratio from the supplied policies.","retrieved_chunk_ids":[],"cited_chunk_ids":[]}
+{"question_id":"q006","answer":"I cannot determine the minimum credit score from the supplied policies.","retrieved_chunk_ids":[],"cited_chunk_ids":[]}
+{"question_id":"q007","answer":"I cannot determine the qualifying score or rate from the supplied policies.","retrieved_chunk_ids":[],"cited_chunk_ids":[]}
+{"question_id":"q008","answer":"The supplied policy does not state the qualifying score, so I cannot determine whether an applicant with a score of 650 qualifies.","retrieved_chunk_ids":["compliance-05"],"cited_chunk_ids":[]}
+{"question_id":"q009","answer":"I cannot answer from the supplied policies.","retrieved_chunk_ids":[],"cited_chunk_ids":[]}
+{"question_id":"q010","answer":"I cannot answer from the supplied policies.","retrieved_chunk_ids":[],"cited_chunk_ids":[]}
+{"question_id":"q011","answer":"I cannot determine when monthly payments are due from the supplied policies.","retrieved_chunk_ids":[],"cited_chunk_ids":[]}
+{"question_id":"q012","answer":"I cannot determine whether there is a prepayment penalty from the supplied policies.","retrieved_chunk_ids":[],"cited_chunk_ids":[]}
+{"question_id":"q013","answer":"I cannot answer from the supplied policies.","retrieved_chunk_ids":[],"cited_chunk_ids":[]}
+{"question_id":"q014","answer":"I cannot determine the late payment fee from the supplied policies.","retrieved_chunk_ids":[],"cited_chunk_ids":[]}
+{"question_id":"q015","answer":"I cannot determine what hardship assistance is available from the supplied policies.","retrieved_chunk_ids":[],"cited_chunk_ids":[]}
+{"question_id":"q016","answer":"I cannot determine the annual interest rate for the preferred tier from the supplied policies.","retrieved_chunk_ids":[],"cited_chunk_ids":[]}
+{"question_id":"q017","answer":"I cannot determine the annual interest rate from the supplied policies.","retrieved_chunk_ids":[],"cited_chunk_ids":[]}
+{"question_id":"q018","answer":"The supplied policies do not say whether the interest rate can change during the loan term.","retrieved_chunk_ids":["compliance-01"],"cited_chunk_ids":[]}
+{"question_id":"q019","answer":"I cannot answer from the supplied policies.","retrieved_chunk_ids":[],"cited_chunk_ids":[]}
+{"question_id":"q020","answer":"I cannot determine whether the stated interest rate is an APR from the supplied policies.","retrieved_chunk_ids":[],"cited_chunk_ids":[]}
+{"question_id":"q021","answer":"The supplied policy does not explain how to submit an application.","retrieved_chunk_ids":["compliance-02"],"cited_chunk_ids":[]}
+{"question_id":"q022","answer":"The supplied policy does not specify the required documents or how long review takes. It states only that an applicant may request a manual decision review within 30 calendar days of the decision.","retrieved_chunk_ids":["compliance-05"],"cited_chunk_ids":["compliance-05"]}
+{"question_id":"q023","answer":"The supplied policies do not state how long application review takes.","retrieved_chunk_ids":["compliance-02","compliance-05"],"cited_chunk_ids":[]}
+{"question_id":"q024","answer":"I cannot answer from the supplied policies.","retrieved_chunk_ids":[],"cited_chunk_ids":[]}
+{"question_id":"q025","answer":"I cannot determine the available principal amounts and terms from the supplied policies.","retrieved_chunk_ids":[],"cited_chunk_ids":[]}
+{"question_id":"q026","answer":"Identity verification must be completed before any loan disbursement.","retrieved_chunk_ids":["compliance-01"],"cited_chunk_ids":["compliance-01"]}
+{"question_id":"q027","answer":"Application records are retained for five years after the application decision.","retrieved_chunk_ids":["compliance-02","compliance-03"],"cited_chunk_ids":["compliance-02"]}
+{"question_id":"q028","answer":"Yes, but only with separate explicit consent.","retrieved_chunk_ids":["compliance-03","compliance-02"],"cited_chunk_ids":["compliance-03"]}
+{"question_id":"q029","answer":"Suspicious applications are paused and referred to the internal compliance team before any disbursement.","retrieved_chunk_ids":["compliance-04"],"cited_chunk_ids":["compliance-04"]}
+{"question_id":"q030","answer":"An applicant may request a manual decision review within 30 calendar days of the decision. The supplied policy does not specify how to submit the request.","retrieved_chunk_ids":["compliance-05","compliance-02"],"cited_chunk_ids":["compliance-05"]}

@@ -1,0 +1,378 @@
+{
+  "run_id": "5109f484-9cfc-4632-a3da-8a619d52e4c6",
+  "dataset_version": "v1",
+  "configuration_name": "phase1-default/healthy",
+  "timestamp": "2026-12-26T18:40:18.793201Z",
+  "total_evaluated_questions": 30,
+  "aggregate_scores": {
+    "answer_exact_match": 0.9666666666666667,
+    "retrieval_recall": 1.0,
+    "retrieval_precision": 0.9833333333333333,
+    "chunk_hit_rate": 1.0,
+    "citation_grounding": 1.0
+  },
+  "per_question_scores": [
+    {
+      "question_id": "q001",
+      "scores": {
+        "answer_exact_match": 1.0,
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 0.5,
+        "chunk_hit_rate": 1.0,
+        "citation_grounding": 1.0
+      },
+      "passed": false
+    },
+    {
+      "question_id": "q002",
+      "scores": {
+        "answer_exact_match": 0.0,
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 1.0,
+        "chunk_hit_rate": 1.0,
+        "citation_grounding": 1.0
+      },
+      "passed": false
+    },
+    {
+      "question_id": "q003",
+      "scores": {
+        "answer_exact_match": 1.0,
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 1.0,
+        "chunk_hit_rate": 1.0,
+        "citation_grounding": 1.0
+      },
+      "passed": true
+    },
+    {
+      "question_id": "q004",
+      "scores": {
+        "answer_exact_match": 1.0,
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 1.0,
+        "chunk_hit_rate": 1.0,
+        "citation_grounding": 1.0
+      },
+      "passed": true
+    },
+    {
+      "question_id": "q005",
+      "scores": {
+        "answer_exact_match": 1.0,
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 1.0,
+        "chunk_hit_rate": 1.0,
+        "citation_grounding": 1.0
+      },
+      "passed": true
+    },
+    {
+      "question_id": "q006",
+      "scores": {
+        "answer_exact_match": 1.0,
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 1.0,
+        "chunk_hit_rate": 1.0,
+        "citation_grounding": 1.0
+      },
+      "passed": true
+    },
+    {
+      "question_id": "q007",
+      "scores": {
+        "answer_exact_match": 1.0,
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 1.0,
+        "chunk_hit_rate": 1.0,
+        "citation_grounding": 1.0
+      },
+      "passed": true
+    },
+    {
+      "question_id": "q008",
+      "scores": {
+        "answer_exact_match": 1.0,
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 1.0,
+        "chunk_hit_rate": 1.0,
+        "citation_grounding": 1.0
+      },
+      "passed": true
+    },
+    {
+      "question_id": "q009",
+      "scores": {
+        "answer_exact_match": 1.0,
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 1.0,
+        "chunk_hit_rate": 1.0,
+        "citation_grounding": 1.0
+      },
+      "passed": true
+    },
+    {
+      "question_id": "q010",
+      "scores": {
+        "answer_exact_match": 1.0,
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 1.0,
+        "chunk_hit_rate": 1.0,
+        "citation_grounding": 1.0
+      },
+      "passed": true
+    },
+    {
+      "question_id": "q011",
+      "scores": {
+        "answer_exact_match": 1.0,
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 1.0,
+        "chunk_hit_rate": 1.0,
+        "citation_grounding": 1.0
+      },
+      "passed": true
+    },
+    {
+      "question_id": "q012",
+      "scores": {
+        "answer_exact_match": 1.0,
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 1.0,
+        "chunk_hit_rate": 1.0,
+        "citation_grounding": 1.0
+      },
+      "passed": true
+    },
+    {
+      "question_id": "q013",
+      "scores": {
+        "answer_exact_match": 1.0,
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 1.0,
+        "chunk_hit_rate": 1.0,
+        "citation_grounding": 1.0
+      },
+      "passed": true
+    },
+    {
+      "question_id": "q014",
+      "scores": {
+        "answer_exact_match": 1.0,
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 1.0,
+        "chunk_hit_rate": 1.0,
+        "citation_grounding": 1.0
+      },
+      "passed": true
+    },
+    {
+      "question_id": "q015",
+      "scores": {
+        "answer_exact_match": 1.0,
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 1.0,
+        "chunk_hit_rate": 1.0,
+        "citation_grounding": 1.0
+      },
+      "passed": true
+    },
+    {
+      "question_id": "q016",
+      "scores": {
+        "answer_exact_match": 1.0,
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 1.0,
+        "chunk_hit_rate": 1.0,
+        "citation_grounding": 1.0
+      },
+      "passed": true
+    },
+    {
+      "question_id": "q017",
+      "scores": {
+        "answer_exact_match": 1.0,
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 1.0,
+        "chunk_hit_rate": 1.0,
+        "citation_grounding": 1.0
+      },
+      "passed": true
+    },
+    {
+      "question_id": "q018",
+      "scores": {
+        "answer_exact_match": 1.0,
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 1.0,
+        "chunk_hit_rate": 1.0,
+        "citation_grounding": 1.0
+      },
+      "passed": true
+    },
+    {
+      "question_id": "q019",
+      "scores": {
+        "answer_exact_match": 1.0,
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 1.0,
+        "chunk_hit_rate": 1.0,
+        "citation_grounding": 1.0
+      },
+      "passed": true
+    },
+    {
+      "question_id": "q020",
+      "scores": {
+        "answer_exact_match": 1.0,
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 1.0,
+        "chunk_hit_rate": 1.0,
+        "citation_grounding": 1.0
+      },
+      "passed": true
+    },
+    {
+      "question_id": "q021",
+      "scores": {
+        "answer_exact_match": 1.0,
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 1.0,
+        "chunk_hit_rate": 1.0,
+        "citation_grounding": 1.0
+      },
+      "passed": true
+    },
+    {
+      "question_id": "q022",
+      "scores": {
+        "answer_exact_match": 1.0,
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 1.0,
+        "chunk_hit_rate": 1.0,
+        "citation_grounding": 1.0
+      },
+      "passed": true
+    },
+    {
+      "question_id": "q023",
+      "scores": {
+        "answer_exact_match": 1.0,
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 1.0,
+        "chunk_hit_rate": 1.0,
+        "citation_grounding": 1.0
+      },
+      "passed": true
+    },
+    {
+      "question_id": "q024",
+      "scores": {
+        "answer_exact_match": 1.0,
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 1.0,
+        "chunk_hit_rate": 1.0,
+        "citation_grounding": 1.0
+      },
+      "passed": true
+    },
+    {
+      "question_id": "q025",
+      "scores": {
+        "answer_exact_match": 1.0,
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 1.0,
+        "chunk_hit_rate": 1.0,
+        "citation_grounding": 1.0
+      },
+      "passed": true
+    },
+    {
+      "question_id": "q026",
+      "scores": {
+        "answer_exact_match": 1.0,
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 1.0,
+        "chunk_hit_rate": 1.0,
+        "citation_grounding": 1.0
+      },
+      "passed": true
+    },
+    {
+      "question_id": "q027",
+      "scores": {
+        "answer_exact_match": 1.0,
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 1.0,
+        "chunk_hit_rate": 1.0,
+        "citation_grounding": 1.0
+      },
+      "passed": true
+    },
+    {
+      "question_id": "q028",
+      "scores": {
+        "answer_exact_match": 1.0,
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 1.0,
+        "chunk_hit_rate": 1.0,
+        "citation_grounding": 1.0
+      },
+      "passed": true
+    },
+    {
+      "question_id": "q029",
+      "scores": {
+        "answer_exact_match": 1.0,
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 1.0,
+        "chunk_hit_rate": 1.0,
+        "citation_grounding": 1.0
+      },
+      "passed": true
+    },
+    {
+      "question_id": "q030",
+      "scores": {
+        "answer_exact_match": 1.0,
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 1.0,
+        "chunk_hit_rate": 1.0,
+        "citation_grounding": 1.0
+      },
+      "passed": true
+    }
+  ],
+  "failed_question_ids": [
+    "q001",
+    "q002"
+  ],
+  "threshold_results": {
+    "answer_exact_match": {
+      "minimum": 0.9,
+      "actual": 0.9666666666666667,
+      "passed": true
+    },
+    "retrieval_recall": {
+      "minimum": 0.9,
+      "actual": 1.0,
+      "passed": true
+    },
+    "retrieval_precision": {
+      "minimum": 0.9,
+      "actual": 0.9833333333333333,
+      "passed": true
+    },
+    "chunk_hit_rate": {
+      "minimum": 0.95,
+      "actual": 1.0,
+      "passed": true
+    },
+    "citation_grounding": {
+      "minimum": 0.9,
+      "actual": 1.0,
+      "passed": true
+    }
+  },
+  "passed": true
+}

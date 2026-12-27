@@ -1,0 +1,414 @@
+{
+  "report_type": "retrieval_only",
+  "generation_performed": false,
+  "run_id": "64a51569-477a-4851-8cfa-2ee959f32499",
+  "configuration_name": "bm25-healthy",
+  "dataset_version": "v1",
+  "timestamp": "2026-12-26T18:38:36.786328Z",
+  "total_evaluated_questions": 30,
+  "aggregate_scores": {
+    "retrieval_recall": 0.8833333333333333,
+    "retrieval_precision": 0.3833333333333333,
+    "chunk_hit_rate": 0.9
+  },
+  "per_question_scores": [
+    {
+      "question_id": "q001",
+      "retrieved_chunk_ids": [
+        "eligibility-01",
+        "compliance-05"
+      ],
+      "scores": {
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 0.5,
+        "chunk_hit_rate": 1.0
+      }
+    },
+    {
+      "question_id": "q002",
+      "retrieved_chunk_ids": [
+        "application-03",
+        "application-02"
+      ],
+      "scores": {
+        "retrieval_recall": 0.0,
+        "retrieval_precision": 0.0,
+        "chunk_hit_rate": 0.0
+      }
+    },
+    {
+      "question_id": "q003",
+      "retrieved_chunk_ids": [
+        "eligibility-03",
+        "eligibility-05",
+        "application-02"
+      ],
+      "scores": {
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 0.3333333333333333,
+        "chunk_hit_rate": 1.0
+      }
+    },
+    {
+      "question_id": "q004",
+      "retrieved_chunk_ids": [
+        "eligibility-04",
+        "application-03"
+      ],
+      "scores": {
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 0.5,
+        "chunk_hit_rate": 1.0
+      }
+    },
+    {
+      "question_id": "q005",
+      "retrieved_chunk_ids": [
+        "eligibility-05",
+        "eligibility-03",
+        "application-02"
+      ],
+      "scores": {
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 0.3333333333333333,
+        "chunk_hit_rate": 1.0
+      }
+    },
+    {
+      "question_id": "q006",
+      "retrieved_chunk_ids": [
+        "credit-03",
+        "credit-01",
+        "credit-05"
+      ],
+      "scores": {
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 0.3333333333333333,
+        "chunk_hit_rate": 1.0
+      }
+    },
+    {
+      "question_id": "q007",
+      "retrieved_chunk_ids": [
+        "credit-06",
+        "rates-01",
+        "credit-02"
+      ],
+      "scores": {
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 0.6666666666666666,
+        "chunk_hit_rate": 1.0
+      }
+    },
+    {
+      "question_id": "q008",
+      "retrieved_chunk_ids": [
+        "credit-03",
+        "credit-02",
+        "compliance-05"
+      ],
+      "scores": {
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 0.3333333333333333,
+        "chunk_hit_rate": 1.0
+      }
+    },
+    {
+      "question_id": "q009",
+      "retrieved_chunk_ids": [
+        "application-02",
+        "credit-02",
+        "credit-03"
+      ],
+      "scores": {
+        "retrieval_recall": 0.0,
+        "retrieval_precision": 0.0,
+        "chunk_hit_rate": 0.0
+      }
+    },
+    {
+      "question_id": "q010",
+      "retrieved_chunk_ids": [
+        "credit-05",
+        "credit-03",
+        "credit-01"
+      ],
+      "scores": {
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 0.3333333333333333,
+        "chunk_hit_rate": 1.0
+      }
+    },
+    {
+      "question_id": "q011",
+      "retrieved_chunk_ids": [
+        "repayment-01",
+        "eligibility-05",
+        "repayment-03"
+      ],
+      "scores": {
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 0.3333333333333333,
+        "chunk_hit_rate": 1.0
+      }
+    },
+    {
+      "question_id": "q012",
+      "retrieved_chunk_ids": [
+        "repayment-02"
+      ],
+      "scores": {
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 1.0,
+        "chunk_hit_rate": 1.0
+      }
+    },
+    {
+      "question_id": "q013",
+      "retrieved_chunk_ids": [
+        "repayment-03",
+        "repayment-04",
+        "repayment-05"
+      ],
+      "scores": {
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 0.3333333333333333,
+        "chunk_hit_rate": 1.0
+      }
+    },
+    {
+      "question_id": "q014",
+      "retrieved_chunk_ids": [
+        "repayment-04",
+        "rates-04",
+        "repayment-03"
+      ],
+      "scores": {
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 0.3333333333333333,
+        "chunk_hit_rate": 1.0
+      }
+    },
+    {
+      "question_id": "q015",
+      "retrieved_chunk_ids": [
+        "repayment-05"
+      ],
+      "scores": {
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 1.0,
+        "chunk_hit_rate": 1.0
+      }
+    },
+    {
+      "question_id": "q016",
+      "retrieved_chunk_ids": [
+        "credit-06",
+        "rates-01",
+        "rates-02"
+      ],
+      "scores": {
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 0.3333333333333333,
+        "chunk_hit_rate": 1.0
+      }
+    },
+    {
+      "question_id": "q017",
+      "retrieved_chunk_ids": [
+        "rates-02",
+        "credit-06",
+        "rates-01"
+      ],
+      "scores": {
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 0.3333333333333333,
+        "chunk_hit_rate": 1.0
+      }
+    },
+    {
+      "question_id": "q018",
+      "retrieved_chunk_ids": [
+        "rates-03",
+        "rates-05",
+        "credit-06"
+      ],
+      "scores": {
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 0.3333333333333333,
+        "chunk_hit_rate": 1.0
+      }
+    },
+    {
+      "question_id": "q019",
+      "retrieved_chunk_ids": [
+        "rates-04",
+        "rates-05",
+        "repayment-04"
+      ],
+      "scores": {
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 0.3333333333333333,
+        "chunk_hit_rate": 1.0
+      }
+    },
+    {
+      "question_id": "q020",
+      "retrieved_chunk_ids": [
+        "rates-05",
+        "rates-03",
+        "credit-06"
+      ],
+      "scores": {
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 0.3333333333333333,
+        "chunk_hit_rate": 1.0
+      }
+    },
+    {
+      "question_id": "q021",
+      "retrieved_chunk_ids": [
+        "compliance-02",
+        "application-01",
+        "credit-04"
+      ],
+      "scores": {
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 0.3333333333333333,
+        "chunk_hit_rate": 1.0
+      }
+    },
+    {
+      "question_id": "q022",
+      "retrieved_chunk_ids": [
+        "application-03",
+        "compliance-05",
+        "repayment-05"
+      ],
+      "scores": {
+        "retrieval_recall": 0.5,
+        "retrieval_precision": 0.3333333333333333,
+        "chunk_hit_rate": 1.0
+      }
+    },
+    {
+      "question_id": "q023",
+      "retrieved_chunk_ids": [
+        "compliance-02",
+        "credit-04",
+        "compliance-05"
+      ],
+      "scores": {
+        "retrieval_recall": 0.0,
+        "retrieval_precision": 0.0,
+        "chunk_hit_rate": 0.0
+      }
+    },
+    {
+      "question_id": "q024",
+      "retrieved_chunk_ids": [
+        "application-04",
+        "credit-05",
+        "repayment-05"
+      ],
+      "scores": {
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 0.3333333333333333,
+        "chunk_hit_rate": 1.0
+      }
+    },
+    {
+      "question_id": "q025",
+      "retrieved_chunk_ids": [
+        "application-05",
+        "rates-04"
+      ],
+      "scores": {
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 0.5,
+        "chunk_hit_rate": 1.0
+      }
+    },
+    {
+      "question_id": "q026",
+      "retrieved_chunk_ids": [
+        "compliance-01",
+        "credit-05",
+        "application-02"
+      ],
+      "scores": {
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 0.3333333333333333,
+        "chunk_hit_rate": 1.0
+      }
+    },
+    {
+      "question_id": "q027",
+      "retrieved_chunk_ids": [
+        "compliance-02",
+        "compliance-03",
+        "credit-04"
+      ],
+      "scores": {
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 0.3333333333333333,
+        "chunk_hit_rate": 1.0
+      }
+    },
+    {
+      "question_id": "q028",
+      "retrieved_chunk_ids": [
+        "compliance-03",
+        "compliance-02"
+      ],
+      "scores": {
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 0.5,
+        "chunk_hit_rate": 1.0
+      }
+    },
+    {
+      "question_id": "q029",
+      "retrieved_chunk_ids": [
+        "compliance-04",
+        "application-01"
+      ],
+      "scores": {
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 0.5,
+        "chunk_hit_rate": 1.0
+      }
+    },
+    {
+      "question_id": "q030",
+      "retrieved_chunk_ids": [
+        "compliance-05",
+        "repayment-05",
+        "compliance-02"
+      ],
+      "scores": {
+        "retrieval_recall": 1.0,
+        "retrieval_precision": 0.3333333333333333,
+        "chunk_hit_rate": 1.0
+      }
+    }
+  ],
+  "threshold_results": {
+    "retrieval_recall": {
+      "minimum": 0.8,
+      "actual": 0.8833333333333333,
+      "passed": true
+    },
+    "retrieval_precision": {
+      "minimum": 0.3,
+      "actual": 0.3833333333333333,
+      "passed": true
+    },
+    "chunk_hit_rate": {
+      "minimum": 0.85,
+      "actual": 0.9,
+      "passed": true
+    }
+  },
+  "passed": true
+}

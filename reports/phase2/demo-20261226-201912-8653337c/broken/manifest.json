@@ -1,0 +1,46 @@
+{
+  "run_id": "0b31620b-943a-4c15-8e1f-cb533dde2491",
+  "status": "completed",
+  "started_at": "2026-12-27T01:19:56.025886Z",
+  "completed_at": "2026-12-27T01:20:31.549993Z",
+  "dataset_version": "v1",
+  "rag_config": {
+    "name": "bm25-broken",
+    "retrieval": {
+      "top_k": 3,
+      "document_ids": [
+        "compliance"
+      ],
+      "min_score": 0.0
+    },
+    "generation": {
+      "model": "gpt-6.1-terra",
+      "base_url": "https://api.openai.com/v1",
+      "api_key_env": "OPENAI_API_KEY",
+      "timeout_seconds": 60.0,
+      "max_tokens": 1024,
+      "reasoning_effort": "none"
+    }
+  },
+  "evaluation_config": {
+    "name": "phase2-retrieval-grounding",
+    "thresholds": {
+      "answer_exact_match": 0.0,
+      "retrieval_recall": 0.8,
+      "retrieval_precision": 0.3,
+      "chunk_hit_rate": 0.85,
+      "citation_grounding": 0.7
+    }
+  },
+  "input_sha256": {
+    "documents": "8b2158e33b8995e6a1c416b6a555107a42e5da836a3f2c14fb109fcac97baadd",
+    "golden": "97abb8c9ec7e18fc79e806902251f7c071f13ef48debc29cac0b6a41df8cc0c6",
+    "rag_config": "34d77b61367c633d2e63aa7085450871fbae78f820be9f72690178ffa143a502",
+    "evaluation_config": "9b714f285f5fc552679aa1a1989034faf15e019f121fefbafe680e2f8a0c2d5c"
+  },
+  "prompt_version": "grounded-policy-v1",
+  "prompt_sha256": "cf3a2c9da3beefdee7e9d579ba04008ed1fbcbb028bb104dacc96a2aeb5fe3c7",
+  "total_questions": 30,
+  "completed_questions": 30,
+  "error": null
+}
