@@ -1,0 +1,14 @@
+{
+  "name": "quality-regression-v1",
+  "monitored_metrics": [
+    "retrieval_recall", "retrieval_precision", "chunk_hit_rate", "citation_grounding"
+  ],
+  "max_allowed_drop": {
+    "answer_exact_match": 0.1,
+    "retrieval_recall": 0.1,
+    "retrieval_precision": 0.1,
+    "chunk_hit_rate": 0.1,
+    "citation_grounding": 0.1
+  },
+  "trigger_on_threshold_failure": true
+}
