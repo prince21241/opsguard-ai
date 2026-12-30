@@ -4,18 +4,25 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "opsguard-eval"
-version = "0.1.0"
-description = "Offline evaluation of answer and evidence quality"
+version = "0.2.0"
+description = "Evaluate RAG quality, detect regressions, and investigate saved incidents locally"
+readme = "README.md"
+keywords = ["rag", "llm-evaluation", "mlops", "observability"]
 requires-python = ">=3.12"
 dependencies = ["pydantic>=2.7,<3", "python-dotenv>=1,<2"]
 
 [project.optional-dependencies]
 dev = ["pytest>=8,<10", "ruff>=0.9,<1"]
 
+[project.urls]
+Repository = "https://github.com/prince21241/opsguard-ai"
+Issues = "https://github.com/prince21241/opsguard-ai/issues"
+
 [project.scripts]
 opsguard-eval = "opsguard_eval.cli:main"
 opsguard-rag = "opsguard_rag.cli:main"
 opsguard-incidents = "opsguard_incidents.cli:main"
+opsguard-dashboard = "opsguard_dashboard.server:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
@@ -29,3 +36,6 @@ target-version = "py312"
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B"]
+
+[tool.setuptools.package-data]
+opsguard_dashboard = ["static/*.html", "static/*.css", "static/*.js"]

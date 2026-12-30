@@ -17,3 +17,9 @@ reports/quality-gates/
 
 # Generated local incident comparisons and investigations
 reports/incidents/
+
+# Local dashboard logs, process ID, and packaging checks
+reports/dashboard/
+
+# Isolated portfolio demonstration snapshots
+reports/showcase/
