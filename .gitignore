@@ -23,3 +23,6 @@ reports/dashboard/
 
 # Isolated portfolio demonstration snapshots
 reports/showcase/
+
+# Local cumulative Bedrock reservations and future live test artifacts
+reports/bedrock/

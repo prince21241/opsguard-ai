@@ -26,7 +26,7 @@ Show Run comparison. Explain recall versus precision and the difference between 
 
 **2:15–3:00: explain limitations and extension.**
 
-“Exact match is lexical, and citation membership cannot prove every sentence is faithful. This is a small synthetic experiment. The next provider integration is Bedrock behind the same generator interface.”
+“Exact match is lexical, and citation membership cannot prove every sentence is faithful. This is a small synthetic experiment. Bedrock implements the same generator interface with mocked offline coverage; its live comparison is still pending.”
 
 ## Observed live experiment
 
@@ -63,4 +63,4 @@ Do not add production-user counts, cost savings, accuracy gains, or employer imp
 
 ## Release and next step
 
-The portfolio release is 0.2.0. The credential-free showcase is the reviewer entry point. Next: add an optional Bedrock generator, test its contract offline, and perform an explicitly configured live comparison. This portfolio work creates no AWS resources or permissions.
+The portfolio release is 0.2.0. The credential-free showcase is the reviewer entry point. An optional Bedrock generator and conservative $1 estimated spending guard now have mocked offline coverage. Next: explicitly authorize local AWS setup and a live comparison. See [Bedrock setup and limits](bedrock.md). This work creates no AWS resources or permissions.

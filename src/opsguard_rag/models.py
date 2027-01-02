@@ -17,6 +17,7 @@ class RetrievalConfig(Model):
 
 
 class GenerationConfig(Model):
+    provider: Literal["openai"] = "openai"
     model: Identifier
     base_url: Identifier
     api_key_env: Annotated[str, StringConstraints(pattern=r"^[A-Za-z_][A-Za-z0-9_]*$")] = (
@@ -41,10 +42,22 @@ class GenerationConfig(Model):
         return value.rstrip("/")
 
 
+class BedrockGenerationConfig(Model):
+    provider: Literal["bedrock"]
+    model: Literal["amazon.nova-micro-v1:0"] = "amazon.nova-micro-v1:0"
+    region: Literal["us-east-1"] = "us-east-1"
+    profile: Identifier | None = None
+    timeout_seconds: PositiveFloat = 60.0
+    max_tokens: int = Field(default=256, ge=64, le=512)
+    budget_usd: float = Field(default=1.0, gt=0, le=1, allow_inf_nan=False)
+    ledger_path: Identifier = "reports/bedrock/spending.json"
+    max_requests: int = Field(default=100, ge=1, le=100)
+
+
 class RagConfig(Model):
     name: Identifier
     retrieval: RetrievalConfig
-    generation: GenerationConfig
+    generation: GenerationConfig | BedrockGenerationConfig
 
 
 class Question(Model):

@@ -12,14 +12,21 @@ from dotenv import load_dotenv
 from opsguard_eval.io import load_config, load_jsonl, validate_golden, write_report
 from opsguard_eval.models import Document, GoldenExample
 
+from .bedrock import BedrockGenerator
 from .benchmark import fingerprint, run_benchmark
-from .generation import GenerationError, HostedGenerator
-from .models import Question, RagConfig
+from .generation import AnswerGenerator, GenerationError, HostedGenerator
+from .models import BedrockGenerationConfig, GenerationConfig, Question, RagConfig
 from .pipeline import RagPipeline
 from .retrieval import BM25Retriever
 from .retrieval_evaluation import evaluate_retrieval
 
 logger = logging.getLogger("opsguard_rag")
+
+
+def make_generator(config: GenerationConfig | BedrockGenerationConfig) -> AnswerGenerator:
+    if isinstance(config, BedrockGenerationConfig):
+        return BedrockGenerator(config)
+    return HostedGenerator(config)
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -62,7 +69,7 @@ def main(argv: list[str] | None = None) -> int:
         if args.command == "ask":
             question = Question(question_id="interactive", question=args.question)
             retriever.retrieve(question.question, config.retrieval)
-            pipeline = RagPipeline(retriever, HostedGenerator(config.generation), config.retrieval)
+            pipeline = RagPipeline(retriever, make_generator(config.generation), config.retrieval)
             trace = pipeline.answer(question)
             print(trace.model_dump_json(indent=2))
             return 0
@@ -92,7 +99,7 @@ def main(argv: list[str] | None = None) -> int:
                 documents,
                 config,
                 quality,
-                HostedGenerator(config.generation),
+                make_generator(config.generation),
                 output,
                 hashes,
             )

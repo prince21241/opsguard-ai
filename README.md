@@ -74,7 +74,7 @@ flowchart LR
     J --> U
 ```
 
-Golden answers are used by the evaluator, not supplied to retrieval or generation. The `AnswerGenerator` protocol separates the provider from prediction capture and evaluation. AWS Bedrock is the next planned integration; it is not implemented yet.
+Golden answers are used by the evaluator, not supplied to retrieval or generation. The `AnswerGenerator` protocol separates the provider from prediction capture and evaluation. An optional AWS Bedrock adapter now has mocked offline coverage and a conservative cumulative $1 estimated spending guard. See [Bedrock setup and limits](docs/bedrock.md); live verification and deployment remain unfinished.
 
 Read the [portfolio case study and interview walkthrough](docs/portfolio.md) for the problem, design choices, demonstration script, and limitations. See [CONTRIBUTING.md](CONTRIBUTING.md) for development checks.
 
@@ -114,7 +114,7 @@ For live generation, expose `OPENAI_API_KEY` locally or use the ignored `.env` f
 | Module | Responsibility |
 | --- | --- |
 | [opsguard_eval](src/opsguard_eval/) | Validation, scoring, reports, CLI exits, and offline gates |
-| [opsguard_rag](src/opsguard_rag/) | Retrieval, provider interface, OpenAI generation, traces, and manifests |
+| [opsguard_rag](src/opsguard_rag/) | Retrieval, OpenAI and optional Bedrock generation, spending guard, traces, and manifests |
 | [opsguard_incidents](src/opsguard_incidents/) | Run comparison, configurable triggers, and investigation evidence |
 | [opsguard_dashboard](src/opsguard_dashboard/) | Typed report catalog, loopback-only HTTP API, and browser interface |
 
@@ -134,4 +134,4 @@ All financial policies, currency, jurisdictions, and questions are **synthetic t
 - [Phase 5: dashboard guide](docs/phase5.md)
 - [Contributing and validation](CONTRIBUTING.md)
 
-Next: AWS Bedrock behind the existing generator interface, evaluated against the same dataset. Cloud deployment remains a later decision.
+Next: authorize local AWS authentication setup, verify one Bedrock answer, then evaluate against the same dataset within the testing budget. Cloud deployment remains a later decision.

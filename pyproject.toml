@@ -13,6 +13,7 @@ dependencies = ["pydantic>=2.7,<3", "python-dotenv>=1,<2"]
 
 [project.optional-dependencies]
 dev = ["pytest>=8,<10", "ruff>=0.9,<1"]
+bedrock = ["boto3>=1.35,<2"]
 
 [project.urls]
 Repository = "https://github.com/prince21241/opsguard-ai"
